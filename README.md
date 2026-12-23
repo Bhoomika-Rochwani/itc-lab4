@@ -1,4 +1,5 @@
-# ITC lab 04
-this repository is for learning Git and Github
-student name = Bhoomika Rochwani
-lab date = 15 dec 2026
+# My ITC lab 4 project
+Name : Bhoomika Rochwani
+Lab Date : 21 december 2026
+This is my Git version control lab.
+
